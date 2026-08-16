@@ -36,25 +36,6 @@ Malignant is treated as the positive class, because a false negative (a missed c
 
 `https://github.com/2025ac05332/2025ac05332_ML_Assignment2`
 
-### Repository structure
-
-```
-2025ac05332_ML_Assignment2/
-│-- app.py                 <- to be added
-│-- requirements.txt
-│-- README.md
-│-- test_data.csv          <- 171 test rows used for all reported metrics
-│-- model/
-    │-- ml_assignment.py   <- all 5 models, metrics and plots
-```
-
-**To run:**
-
-```bash
-pip install -r requirements.txt
-python model/ml_assignment.py
-```
-
 ---
 
 ## d. Models Used
