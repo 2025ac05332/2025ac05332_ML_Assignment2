@@ -34,7 +34,7 @@ Malignant is treated as the positive class, because a false negative (a missed c
 
 ## c. GitHub Repository Link
 
-`https://github.com/<your-username>/2025ac05332_ML_Assignment2`
+`https://github.com/2025ac05332/2025ac05332_ML_Assignment2`
 
 ### Repository structure
 
